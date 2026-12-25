@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-LINE = "You set me to 6, walked away, and left me alone with your sourdough and my feelings - I did not burn your toast, I finished the argument you started."
+LINE = "My crumb tray has not been emptied since March; a toaster sitting in six months of crumbs does not brown toast, it holds a tiny funeral with smoke."
 
 
 def main() -> None:
